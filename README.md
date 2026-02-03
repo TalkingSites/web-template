@@ -1,4 +1,1 @@
-# Websites Template
-A template for a simple static website.
-
-Read more on the [template.talkingsites.org](template website)
+Use -> [SpaceClub! Template repo](https://github.com/orgs/TalkingSites/spaceclub-template) instead
